@@ -1,0 +1,3 @@
+statistics::_::<impl waveform::_::_serde::Deserialize<'de> for DetectionResult>::deserialize::__Field
+statistics::_::<impl waveform::_::_serde::Deserialize<'de> for EventCandidate>::deserialize::__Field
+statistics::_::<impl waveform::_::_serde::Deserialize<'de> for SnrResult>::deserialize::__Field
